@@ -376,19 +376,3 @@ Contributions are welcome! Please:
 ## 📝 License
 
 This project is licensed under the MIT License.
-
-## 🙏 Acknowledgments
-
-- FastF1 library for F1 data
-- Ergast API for historical F1 data
-- OpenAI for GPT models
-- Streamlit for the dashboard framework
-
-## 📧 Contact
-
-For questions or support, please open an issue on GitHub.
-
----
-
-**Built with ❤️ for F1 fans and data scientists**
-
